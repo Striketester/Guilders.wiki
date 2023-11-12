@@ -1,0 +1,1 @@
+The primary faction that calls Cerbe its home, Errack is in a war against Re-Jent Mechanized Group. Like all colonial forces Errack works for the mining and industry of Erasol Plasma. Armed campaigns started as far back as N.T.D 144 and official corporate war was declared in N.T.D 167.
