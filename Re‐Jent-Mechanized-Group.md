@@ -1,0 +1,1 @@
+A faction of miners dedicated to taking over all Erasol Plasma production on planet. Well armed and funded by Sol and Proximan backers known for use of Mech Mining Crusaders.
